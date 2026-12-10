@@ -38,15 +38,14 @@ Sprint Backlog public (GitHub Projects) :
 | | |
 |---|---|
 | Périmètre | 19 tickets d'origine → 38 éléments en 7 epics, dont 33 planifiés (143 points) |
-| Planning | 5 sprints de 2 semaines, du 23/11/2026 au 12/02/2027, pause et gel des mises en production pendant les fêtes |
+| Planning | 5 sprints de 2 semaines, du 23/11/2026 au 12/02/2027, pause et deployment freeze pendant les fêtes |
 | Budget | 75 376 € ; provision d'un sprint (16 349 €) débloquée par le comité |
-| Point bloquant | automatisation des tests (phase 2) : sprint ajusté, dette visible, plan de formation, renfort expert |
+| Point bloquant | automatisation des tests (phase 2) : sprint ajusté, technical debt visible, plan de formation, renfort expert |
 | Veille | 6 thèmes reliés au backlog, 30 outils comparés, 24 sources vérifiées |
 
 ## Méthode
 
-- **Scrum**, complété par des pratiques **Lean** : Kanban avec limite du
-  travail en cours, kaizen, jidoka.
+- **Scrum**, complété par des pratiques **Lean** : Kanban avec WIP limit, kaizen, jidoka.
 - **Priorités MoSCoW**, puis ordre imposé par les dépendances entre
   tâches ; tâches DevOps « habilitantes » ajoutées aux tickets métier.
 - **Estimation par analogie** en points (référence : ticket 12 = 3
@@ -62,7 +61,7 @@ Sprint Backlog public (GitHub Projects) :
 - Cas d'étude : l'avancement du sprint 1 présenté au comité (30/11/2026)
   est **simulé**, et annoncé comme tel ; aucun résultat n'est inventé
   au-delà de cette date.
-- Les charges sociales, l'hébergement de la préproduction et les licences
+- Les charges sociales, l'hébergement du staging et les licences
   sont des hypothèses écrites dans la proposition commerciale.
 - Les outils proposés par la veille restent à valider par l'équipe, par
   une mesure sur les données de CATASTERRE.
